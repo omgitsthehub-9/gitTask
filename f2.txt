@@ -1,2 +1,4 @@
 f2 modified in master 
 final change in master
+this change for sec branch
+line for 2nd branch
